@@ -18,7 +18,7 @@ const MAX_CHARS = 199;
 const beats = [
   "Sorry I'm late",
   "a flock of pigeons held a tribunal on my balcony",
-  "and sentenced me to community service as their designated crumb guy",
+  "and found me guilty of withholding crumbs",
 ];
 
 function buildExcuse(parts: string[]): string {
